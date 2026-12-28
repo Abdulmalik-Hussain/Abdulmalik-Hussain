@@ -16,7 +16,7 @@ Students describe the room they want in their own words. The agent searches the 
 
 ## Al-Kunooz Agricultural Solutions website
 
-A bilingual product website, in Arabic (right to left) and English, for an agricultural supplier in Sudan. It includes a product catalogue. Built with AI assistance, and the code is private.
+A bilingual product website, in Arabic (right to left) and English, for an agricultural supplier in Sudan. It includes a product catalogue.the code is private.
 
 ## Tools I use
 
