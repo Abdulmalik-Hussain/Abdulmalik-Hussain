@@ -1,29 +1,36 @@
-# Abdulmalik Babiker
+<p><img src="assets/header.svg" width="100%" alt="Abdulmalik Babiker. Data and AI agents."></p>
 
-**Information Technology student at Multimedia University (MMU), Malaysia. Interested in data and AI agents.**
+I ran into the student housing problem myself when I first arrived in Malaysia. Now I'm building the AI agent I needed back then.
 
-I'm a Sudanese student in the Bachelor of Information Technology (Hons.), Information Systems, at MMU Cyberjaya. My final year project is an AI agent that helps students find a room and a compatible roommate, a problem I ran into myself when I first arrived in Malaysia.
+I'm a Sudanese student in the Bachelor of Information Technology (Hons.), Information Systems, at Multimedia University (MMU) in Cyberjaya.
 
-## Projects
+**[LinkedIn](https://www.linkedin.com/in/abdulmalik-hussain)** &nbsp;·&nbsp; **[Email](mailto:abdulmalik.b.hussain@gmail.com)**
 
-| Project | What it does | Status |
-|---|---|---|
-| **Smart Student Housing Agent** (final year project) | An LLM-based agent that searches student accommodation from a plain-language request, checks its answers against the listing records, and matches roommates. | In progress |
-| **Al-Kunooz Agricultural Solutions website** | A bilingual product website (Arabic right-to-left and English) for an agricultural supplier in Sudan, with a product catalogue. Built with AI assistance. | Code private |
+## Smart Student Housing Agent
 
-## Skills
+*Final year project, in progress*
 
-- **Data:** Python, SQL, Excel
-- **Dashboards:** Power BI, Tableau
-- **Field data collection:** KoboToolbox, ODK
-- **Learning now:** AI agents, the OpenAI API, React
+<p><img src="assets/housing-agent.svg" width="100%" alt="How the agent works. Ask: a student asks for a quiet room near campus. Search: the agent searches listings. Check: it checks price, commute and room type. Match: it matches roommates."></p>
+
+Students describe the room they want in their own words. The agent searches the listings, checks its answers against the listing records, and matches students with compatible roommates.
+
+## Al-Kunooz Agricultural Solutions website
+
+A bilingual product website, in Arabic (right to left) and English, for an agricultural supplier in Sudan. It includes a product catalogue. Built with AI assistance, and the code is private.
+
+## Tools I use
+
+| Area | Tools |
+|:--|:--|
+| **Data** | `Python` `SQL` `Excel` |
+| **Dashboards** | `Power BI` `Tableau` |
+| **Field data collection** | `KoboToolbox` `ODK` |
+| **Learning now** | `AI agents` `OpenAI API` `React` |
 
 ## Community
 
-- Sudanese Cultural Society at MMU
-- Previously on the PR team of the IEEE SUST Student Branch in Sudan
+I'm part of the Sudanese Cultural Society at MMU. Before that, I was on the PR team of the IEEE SUST Student Branch in Sudan.
 
-## Contact
+---
 
-- **LinkedIn:** [abdulmalik-hussain](https://www.linkedin.com/in/abdulmalik-hussain)
-- **Email:** [abdulmalik.b.hussain@gmail.com](mailto:abdulmalik.b.hussain@gmail.com)
+Working on AI agents, data or student housing? **[Send me a message on LinkedIn](https://www.linkedin.com/in/abdulmalik-hussain).**
